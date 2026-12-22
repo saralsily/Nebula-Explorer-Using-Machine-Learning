@@ -49,7 +49,8 @@ In my original run, **Carina's largest color cluster covered 30.53%** of its pix
 
 ##  Explore the code
 
-**[Open my Jupyter Notebook](nebula-explorer-ml-project (1).ipynb)** to see the code, explanations, and full workflow.
+[Open my Jupyter Notebook](<nebula-explorer-ml-project (1).ipynb>)
+ to see the code, explanations, and full workflow.
 
 To run it locally:
 
